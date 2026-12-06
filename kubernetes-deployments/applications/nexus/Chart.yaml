@@ -6,4 +6,4 @@ dependencies:
   - name: nexus3
     alias: nexus
     repository: "oci://ghcr.io/stevehipwell/helm-charts"
-    version: 5.27.0
+    version: 5.28.0
