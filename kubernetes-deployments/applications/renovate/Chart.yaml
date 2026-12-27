@@ -4,5 +4,5 @@ name: renovate
 version: 46.352.2
 dependencies:
   - name: renovate
-    version: 47.39.4
+    version: 47.49.0
     repository: https://renovatebot.github.io/helm-charts/
